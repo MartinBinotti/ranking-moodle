@@ -1,0 +1,2 @@
+Este plugin permite unificar los 4 rankings con los usuarios del curso MBA en ventas existente en Moodle.
+Para su correcta implementación por favor activar el plugin y utilizar los shortcodes [ranking_total], [ranking_aula], [ranking_video] y [ranking_plan] en la/las páginas que se desea mostrar el ranking.
